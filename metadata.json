@@ -1,0 +1,8 @@
+{
+  "name": "AI Symbiotic - Toan& GDKTPL v2.4.1",
+  "description": "Hệ thống AI cộng sinh hỗ trợ học tập môn Toán và GDKTPL. Dự án KHKT năm 2025.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
